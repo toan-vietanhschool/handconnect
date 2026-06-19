@@ -1,0 +1,10 @@
+# Vercel
+.vercel
+
+# Dependencies / build
+node_modules/
+dist/
+
+# OS / misc
+.DS_Store
+*.log
